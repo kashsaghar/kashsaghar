@@ -149,10 +149,8 @@ A computer vision project exploring AI-based face detection from image inputs.
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=kashsaghar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=171126&title_color=E9B8DF&icon_color=F0ABFC&text_color=E8DDEE" />
-<img height="150" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=kashsaghar&layout=compact&theme=tokyonight&hide_border=true&bg_color=171126&title_color=E9B8DF&text_color=E8DDEE&langs_count=8" />
-
-<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=kashsaghar&bg_color=171126&color=E9B8DF&line=C4A7E7&point=F0ABFC&area=true&area_color=49306D&hide_border=true&custom_title=Contribution%20Activity" />
+<img height="180" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=kashsaghar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=171126&title_color=E9B8DF&icon_color=F0ABFC&text_color=E8DDEE" />
+<img height="180" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=kashsaghar&layout=compact&theme=tokyonight&hide_border=true&bg_color=171126&title_color=E9B8DF&text_color=E8DDEE&langs_count=8" />
 
 </div>
 
